@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Gülseren 🌸</title>
+  <meta name="description" content="Gülseren için özel olarak hazırlanmış çiçek bahçesi">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loading-flower">
+      <div class="petal-load"></div>
+      <div class="petal-load"></div>
+      <div class="petal-load"></div>
+      <div class="petal-load"></div>
+      <div class="petal-load"></div>
+      <div class="petal-load"></div>
+      <div class="petal-load"></div>
+      <div class="petal-load"></div>
+    </div>
+    <div class="loading-text">Çiçekler hazırlanıyor...</div>
+  </div>
+
+  <!-- Stars Background -->
+  <div class="stars"></div>
+
+  <!-- Balloons Background -->
+  <div class="balloons-container" id="balloons-container"></div>
+
+  <!-- Falling Petals -->
+  <canvas id="petal-canvas"></canvas>
+
+  <!-- Flower Burst Container -->
+  <div id="flower-burst-container"></div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <span class="hero-subtitle">sana özel</span>
+    <h1 class="hero-name">Gülseren</h1>
+    <div class="hero-line"></div>
+    <p class="hero-message">
+      Bazı tanışmalar insanın yüzünü güldürür... Bu da onlardan biri 😊
+    </p>
+    <div class="scroll-indicator">
+      <span>Keşfet</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Message 1 -->
+  <section class="section">
+    <div class="message-card">
+      <span class="emoji">✨</span>
+      <h2>Merhaba tekrardan gülseren hanım </h2>
+      <p>
+        iyi ki yazmışım sana ve inşallah çok daha güzel günlerimiz olucak Daha birkaç gün oldu ama seninle konuşmak
+        gerçekten çok tatlı güzelliğin sohbetimizede yansıyor...</p>
+    </div>
+  </section>
+
+  <!-- Message 2 -->
+  <section class="section">
+    <div class="message-card">
+      <span class="emoji">😊</span>
+      <h2>Enerjin Çok Güzel</h2>
+      <p>
+        Yazışırken bile enerjini hissedebiliyorum.
+        çok Pozitifsin çok güzel kalplisin seni daha çok tanımak istiyorum
+      </p>
+    </div>
+  </section>
+
+  <!-- Message 3 -->
+  <section class="section">
+    <div class="message-card">
+      <span class="emoji">🦋</span>
+      <h2>Küçük Bir Sürpriz</h2>
+      <p>
+        "Yazılımcıyım, güzel bir sürpriz yapabilirim"
+        dedim ya... İşte bu da o sürpriz
+        Umarım hoşuna gider! Lütfen çabuk iyileş birlikte gülelim güzel gülüşünü görmek istiyorum
+
+
+
+        Bu arada çok güzelsin gülüşün gözlerin saçların herşeyin çok zarif çok tatlı bir kadınsın
+      </p>
+    </div>
+  </section>
+
+  <!-- Flower Garden -->
+  <section class="garden-section" id="garden">
+    <h2 class="garden-title">Senin Çiçek Bahçen</h2>
+    <p class="garden-subtitle">Her birine dokun ✨</p>
+    <div class="flower-grid">
+      <div class="flower-item" data-flower="🌹">
+        <span class="flower-emoji">🌹</span>
+        <span class="flower-label">Gül</span>
+      </div>
+      <div class="flower-item" data-flower="🌸">
+        <span class="flower-emoji">🌸</span>
+        <span class="flower-label">Sakura</span>
+      </div>
+      <div class="flower-item" data-flower="🌺">
+        <span class="flower-emoji">🌺</span>
+        <span class="flower-label">Hibiskus</span>
+      </div>
+      <div class="flower-item" data-flower="🌷">
+        <span class="flower-emoji">🌷</span>
+        <span class="flower-label">Lale</span>
+      </div>
+      <div class="flower-item" data-flower="🌻">
+        <span class="flower-emoji">🌻</span>
+        <span class="flower-label">Ayçiçeği</span>
+      </div>
+      <div class="flower-item" data-flower="💐">
+        <span class="flower-emoji">💐</span>
+        <span class="flower-label">Buket</span>
+      </div>
+      <div class="flower-item" data-flower="🌼">
+        <span class="flower-emoji">🌼</span>
+        <span class="flower-label">Papatya</span>
+      </div>
+      <div class="flower-item" data-flower="🪻">
+        <span class="flower-emoji">🪻</span>
+        <span class="flower-label">Lavanta</span>
+      </div>
+      <div class="flower-item" data-flower="🪷">
+        <span class="flower-emoji">🪷</span>
+        <span class="flower-label">Nilüfer</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bouquet Section -->
+  <section class="bouquet-section" id="bouquet">
+    <canvas id="bouquet-canvas"></canvas>
+    <p class="bouquet-text">Bu buket senin için 🌷</p>
+  </section>
+
+  <!-- Final Section -->
+  <section class="final-section" id="final">
+    <div class="final-card">
+      <span class="final-emoji">🌸</span>
+      <h2>Gülseren</h2>
+      <p>
+        Bu küçük dijital bahçeyi senin için kodladım.
+        Umarım yüzünde bir gülümseme bırakmıştır...
+        <br><br>
+        Çünkü gülümsemen çok güzel 😊
+      </p>
+      <div class="signature">— yazılımcı arkadaşın 🤍</div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
